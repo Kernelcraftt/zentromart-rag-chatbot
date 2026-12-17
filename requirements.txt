@@ -1,8 +1,6 @@
-openai
+openai>=2.20,<3.0
 sentence-transformers
 faiss-cpu
-langchain
-langchain-community
 langchain-text-splitters
 numpy
 pandas
