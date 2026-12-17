@@ -93,13 +93,13 @@ Evaluated on the course practice set (`practice/questions.csv`): **52 questions*
 | Setup | Hit@3 | Required facts | Forbidden content |
 |---|---|---|---|
 | Baseline: English embeddings (`all-MiniLM-L6-v2`), 500-character chunks | 0.53 | 0.43 | 0.02 |
-| Final: multilingual embeddings, section-based chunks | TBD | TBD | TBD |
+| Final: multilingual embeddings, section-based chunks | 0.70 | 0.66 | 0.00 |
 
 | Language | Baseline hit@3 | Baseline required facts | Final hit@3 | Final required facts |
 |---|---|---|---|---|
-| English | 0.70 | 0.46 | TBD | TBD |
-| Hindi | 0.29 | 0.33 | TBD | TBD |
-| Hinglish | 0.20 | 0.40 | TBD | TBD |
+| English | 0.70 | 0.46 | 0.67 | 0.64 |
+| Hindi | 0.29 | 0.33 | 0.71 | 0.83 |
+| Hinglish | 0.20 | 0.40 | 0.80 | 0.60 |
 
 The bot answered "I don't know" on every unanswerable question in the baseline run. The checks are automatic text matching, so they are approximate, and answers vary slightly between runs because the LLM is not fully deterministic.
 
