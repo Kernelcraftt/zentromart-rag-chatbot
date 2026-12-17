@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
+Capstone_Project_Dataset_FTTT_2026/
+capstone_data/
+tickets_created.csv
+.DS_Store
